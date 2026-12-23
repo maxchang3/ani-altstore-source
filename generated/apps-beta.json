@@ -49,6 +49,16 @@
       "beta": true,
       "versions": [
         {
+          "releaseTag": "6.5.0-beta01",
+          "version": "6.5.0",
+          "buildVersion": "6.5.31",
+          "minOSVersion": "16.0",
+          "date": "2026-12-23T11:06:49.000Z",
+          "localizedDescription": "🧪 预发布 6.5.0-beta01\n\n- 新增评论详情页，可查看完整回复、接收回复通知并直接定位到对应回复，支持删除自己发布的评论和回复\r\n- Jellyfin 支持串流与转码播放，全平台支持外挂字幕并记住字幕选择 (#3726 by @chisaato)\r\n- 搜索支持输入关键词、番剧编号、番剧链接和剧集链接，并优化搜索建议与候选结果排序 (#3503 by @rinnein)\r\n- 评论编辑器支持选中文字后设置格式、批量上传图片和粘贴自动识别链接，图片以独立图片块显示，上传失败可重试\r\n- 优化弹幕加载，支持加载经过服务端过滤的弹幕，各来源加载完成即可显示，减少等待时间 (#3754 by @GeneralK1ng)\r\n- 缩短桌面端更新时的重启等待时间，安装准备在下载阶段完成\r\n- macOS 安装包仅支持 Apple 芯片设备，停止提供 Intel 版本",
+          "downloadURL": "https://d2.myani.org/v6.5.0-beta01/ani-6.5.0-beta01.ipa",
+          "size": 48482842
+        },
+        {
           "releaseTag": "6.4.0-beta02",
           "version": "6.4.0",
           "buildVersion": "6.4.32",
