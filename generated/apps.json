@@ -48,6 +48,16 @@
       },
       "versions": [
         {
+          "releaseTag": "6.5.0",
+          "version": "6.5.0",
+          "buildVersion": "6.5.99",
+          "minOSVersion": "16.0",
+          "date": "2026-12-29T13:30:57.000Z",
+          "localizedDescription": "- 支持 DLNA 投屏到局域网电视，覆盖 Android 手机和平板、iOS 与桌面端，可遥控播放、自动切集，并在兼容设备上开启电视弹幕\n- 搜索支持关键词、番剧编号及番剧或剧集链接，并优化搜索建议 (#3503 by @rinnein)\n- Jellyfin 支持串流与转码播放，全平台支持外挂字幕并记住字幕选择 (#3726 by @chisaato)\n- 新增评论详情页和回复通知，可查看完整回复、从通知定位回复，并删除自己发布的评论\n- 新增弹幕质量筛选，可按评分切换弹幕档位，电视端支持使用遥控器调整 (#3774 by @GeneralK1ng)\n- 改进资源自动搜索与匹配，支持识别数据源使用的不同译名，以及收录在正篇页面中的 OVA",
+          "downloadURL": "https://d2.myani.org/v6.5.0/ani-6.5.0.ipa",
+          "size": 49912940
+        },
+        {
           "releaseTag": "6.4.1",
           "version": "6.4.1",
           "buildVersion": "6.4.199",
