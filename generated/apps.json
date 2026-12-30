@@ -48,6 +48,16 @@
       },
       "versions": [
         {
+          "releaseTag": "6.5.1",
+          "version": "6.5.1",
+          "buildVersion": "6.5.199",
+          "minOSVersion": "16.0",
+          "date": "2026-12-30T00:22:07.000Z",
+          "localizedDescription": "- 修复 macOS 13.3 至 15.3 系统上无法播放视频的问题",
+          "downloadURL": "https://d2.myani.org/v6.5.1/ani-6.5.1.ipa",
+          "size": 49913460
+        },
+        {
           "releaseTag": "6.5.0",
           "version": "6.5.0",
           "buildVersion": "6.5.99",
