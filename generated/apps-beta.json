@@ -49,6 +49,16 @@
       "beta": true,
       "versions": [
         {
+          "releaseTag": "6.6.0-beta01",
+          "version": "6.6.0",
+          "buildVersion": "6.6.31",
+          "minOSVersion": "15.1",
+          "date": "2026-12-30T23:24:33.000Z",
+          "localizedDescription": "🧪 预发布 6.6.0-beta01\n\n- 新增从哔哩哔哩导入追番和观看进度，扫码登录后自动对应 Bangumi 条目，预览修改并确认后写入收藏 (#3824, #3825 by @leng-yue)\n- 桌面端画质增强新增「均衡」档，效果和性能开销介于「性能优先」与「最高质量」之间\n- 播放器的图标按钮在鼠标悬停或长按时显示功能提示\n- macOS 支持选择和播放带内封字幕的资源，不再将其标记为不支持播放\n- 修复播放页在后台刷新条目信息后重新查询数据源并重新加载视频的问题，暂停中的视频不会再自行开始播放",
+          "downloadURL": "https://d2.myani.org/v6.6.0-beta01/ani-6.6.0-beta01.ipa",
+          "size": 50146247
+        },
+        {
           "releaseTag": "6.5.0-beta01",
           "version": "6.5.0",
           "buildVersion": "6.5.31",
