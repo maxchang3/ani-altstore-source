@@ -48,6 +48,16 @@
       },
       "versions": [
         {
+          "releaseTag": "6.5.2",
+          "version": "6.5.2",
+          "buildVersion": "6.5.299",
+          "minOSVersion": "16.0",
+          "date": "2027-01-02T01:19:24.000Z",
+          "localizedDescription": "- 修复宽屏下从搜索结果打开番剧时可能闪退的问题 (#3792 by @Claniel)\n- 修复播放时后台查询数据源失败可能导致闪退的问题，动漫花园搜索到末页后不再继续请求下一页 (#3827 by @Mystery406)\n- 修复 iOS 打开选择数据源、弹幕列表、投屏、弹幕设置和「查看全部」等弹窗时可能闪退的问题\n- 修复播放页在后台刷新条目信息后重新查询数据源并重新加载视频的问题，暂停中的视频不会再自行开始播放",
+          "downloadURL": "https://d2.myani.org/v6.5.2/ani-6.5.2.ipa",
+          "size": 49912613
+        },
+        {
           "releaseTag": "6.5.1",
           "version": "6.5.1",
           "buildVersion": "6.5.199",
